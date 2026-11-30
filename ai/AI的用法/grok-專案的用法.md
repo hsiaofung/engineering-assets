@@ -49,12 +49,8 @@ Reviewer 建議：
 
 ## 這次是開發action
 
-Figma: [貼圖或描述]
-API: [METHOD] [PATH]
-Request body:
-[JSON]
-Responses::
-[JSON]
+Figma: [描述或圖片]
+API: [PATH]
 
 UI Spec:
 - Select Behavior: [如何觸發]
@@ -69,6 +65,7 @@ UI Spec:
 - AI會額外載入 skill 裡的固定流程，而不是每次重新判斷。例如: 用哪一個元件? 資料如何傳入? dialog 的開關要寫在哪裡?
 - 會有一致的作法。
 - 會自動套用。
+- 2026/11/26 更新: 不用寫request, response因為我已經上傳open.ai.json 到專案檔案夾中。並要這次是開發action skill 叫用API skill。
 
 ---
 
