@@ -85,4 +85,20 @@ UI Spec:
 - 只指定方法名稱
 
 ## 這次是MR。 
-這次是MR。 GitLab issue URL: https://gitlab.supermicro.com/scc/Web-Management-Platform/-/work_items/22563
+- 目的: 發MR(合併)，會自動幫你寫MR description。並經過你確認才發MR。
+- 用法:
+  - 這次是MR。 GitLab issue URL: https://gitlab.supermicro.com/scc/Web-Management-Platform/-/work_items/22563
+
+## 這次是 Reviewer 建議(這次是 MR issue)
+- 目的: 修改發MR後，reviewer 的建議。
+- 用法:
+  - 這次是 Reviewer 建議，或是這次是 MR issue。
+  - 沒有貼上建議，grok build 會到MR(!365)上看reviewer留下的comment。(如果你上一個工作是要grok build 建立MR。grok build 會自動抓MR comment)
+  - 或是，這次是 Reviewer 建議。[貼上reviewer的建議]
+
+## MR issue 都改好了，可以提交了。(可以推了)
+- 目的: 修改完MR issues，提交。自動幫你寫好reply，經過你確認才提交。
+- 用法:
+    - MR issue 都改好了，可以提交了。
+    - 推上去
+    - 可以推了
