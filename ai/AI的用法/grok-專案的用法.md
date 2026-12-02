@@ -49,6 +49,13 @@ Reviewer 建議：
 
 ## 這次是開發action
 
+### 新版(grok build)
+這次是開發action: delete。   
+Figma: https://www.figma.com/design/O0wMAQYlA7ERvyHXxZXNYj/%E2%91%A3-Compute-01?node-id=13053-288885&t=pqx7H2c735nY4kF5-0    
+API: /rackconfig-service/v1/device-info/appliances/actions/bulk-delete   
+UI spec: https://gitlab.supermicro.com/scc/Web-Management-Platform/-/work_items/22563#delete-single--multiple-seclect   
+
+### 舊版(瀏覽器版)
 Figma: [描述或圖片]
 API: [PATH]
 
@@ -76,3 +83,6 @@ UI Spec:
 - 指定檔案 + 方法（不用貼整段）
 - 指定整個檔案
 - 只指定方法名稱
+
+## 這次是MR。 
+這次是MR。 GitLab issue URL: https://gitlab.supermicro.com/scc/Web-Management-Platform/-/work_items/22563
