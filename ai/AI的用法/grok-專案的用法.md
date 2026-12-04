@@ -45,6 +45,17 @@ Reviewer 建議：
 
 ---
 
+# Flow:
+| 步驟 | 你說的話 | Skill | 說明 |
+| --- | --- | --- | --- |
+| 1 | 「這次是開發action」 | compute-action-dialog | 依 Figma / API / Spec 生程式（不變） |
+| 2 | 「這次是驗證」 | pre-mr-verify | 開 MR 前先掃 checklist，抓慣例問題 |
+| 3 | 「這次是MR」 | mr-description | 產 description 並開 MR（不變） |
+| 4 | 「這次是 Reviewer 建議」 | reviewer-suggestion | 處理單筆 comment（不變） |
+| 5 | 「加進 checklist」（可選） | checklist-update | 若這條以後都會被挑，確認後寫入 checklist |
+| 6 | 「這次是驗證」 | pre-mr-verify | 提交前再掃一次 |
+| 7 | 「MR issue 都改好了，可以提交了」 | — | 最終確認提交（不變） |
+
 # skill
 
 ## 這次是開發action
@@ -102,3 +113,13 @@ UI Spec:
     - MR issue 都改好了，可以提交了。
     - 推上去
     - 可以推了
+
+## 這次是驗證
+- 目的: 驗證grok build 建的code是對的。
+- 用法: 
+  - 這次是驗證
+
+## 加進 checklist    
+- 目的: 把reviewer 的suggestions 加入checklist。減少來回。
+- 用法: 
+  - 加進 checklist
