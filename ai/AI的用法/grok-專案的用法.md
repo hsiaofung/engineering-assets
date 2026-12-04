@@ -48,6 +48,7 @@ Reviewer 建議：
 # Flow:
 | 步驟 | 你說的話 | Skill | 說明 |
 | --- | --- | --- | --- |
+| 0 |  先 review UI 和 API | ui-api-review | review UI and API |
 | 1 | 「這次是開發action」 | compute-action-dialog | 依 Figma / API / Spec 生程式（不變） |
 | 2 | 「這次是驗證」 | pre-mr-verify | 開 MR 前先掃 checklist，抓慣例問題 |
 | 3 | 「這次是MR」 | mr-description | 產 description 並開 MR（不變） |
@@ -123,3 +124,8 @@ UI Spec:
 - 目的: 把reviewer 的suggestions 加入checklist。減少來回。
 - 用法: 
   - 加進 checklist
+
+## 先 review UI 和 API  
+- 目的: 開發前先review UI and API 
+- 用法:
+  - 先 review UI 和 API  
