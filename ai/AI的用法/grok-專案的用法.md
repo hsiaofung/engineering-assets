@@ -129,3 +129,16 @@ UI Spec:
 - 目的: 開發前先review UI and API 
 - 用法:
   - 先 review UI 和 API  
+
+# 套 RBAC
+- 目的: 實作License mode 和 RBAC
+- 用法:  
+  - 套 RBAC 
+
+# 這次是開發 list
+- 目的: 實作List
+- 用法:
+  - 這次是開發 list: processor list 
+    Figma: https://www.figma.com/design/O0wMAQYlA7ERvyHXxZXNYj/%E2%91%A3-Compute-01?node-id=13053-288885&t=pqx7H2c735nY4kF5-0    
+    API: /rackconfig-service/v1/device-info/appliances/actions/bulk-delete   
+    UI spec: https://gitlab.supermicro.com/scc/Web-Management-Platform/-/work_items/22563#delete-single--multiple-seclect   
