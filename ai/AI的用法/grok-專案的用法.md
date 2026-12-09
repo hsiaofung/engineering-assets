@@ -142,3 +142,8 @@ UI Spec:
     Figma: https://www.figma.com/design/O0wMAQYlA7ERvyHXxZXNYj/%E2%91%A3-Compute-01?node-id=13053-288885&t=pqx7H2c735nY4kF5-0    
     API: /rackconfig-service/v1/device-info/appliances/actions/bulk-delete   
     UI spec: https://gitlab.supermicro.com/scc/Web-Management-Platform/-/work_items/22563#delete-single--multiple-seclect   
+
+# 提供 UX 技術支援    
+- 目的: 設計尚未完成前，以 FE 工程師角度提供技術支援與回覆草稿。
+- 用法:
+  - 提供 UX 技術支援 
